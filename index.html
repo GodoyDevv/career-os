@@ -1103,6 +1103,26 @@
         badge: '👑 Épico',
         desc: 'Agente autônomo auditando cadastros de materiais e gerando relatório técnico.',
         completed: false
+      },
+      {
+        id: 'q9',
+        title: 'Código Puro: API FastAPI + Pydantic no GitHub',
+        category: 'Technical Quest',
+        xp: 450,
+        coins: 180,
+        badge: '🐍 Python',
+        desc: 'Criar seu primeiro microserviço em Python (FastAPI + Pydantic) recebendo JSON e validando schema.',
+        completed: false
+      },
+      {
+        id: 'q10',
+        title: 'Selo Pleno: Testes com Pytest & Dockerização',
+        category: 'Technical Quest',
+        xp: 600,
+        coins: 220,
+        badge: '🧪 Qualidade',
+        desc: 'Escrever testes unitários com pytest e empacotar seu agente Python em um Dockerfile funcional.',
+        completed: false
       }
     ];
 
@@ -1408,6 +1428,104 @@
           { title: 'No LinkedIn: Gravar demonstração em vídeo (45s) com o fluxo n8n executando' },
           { title: 'No LinkedIn: Publicar post no padrão gancho + dor corporativa + solução técnica' },
           { title: 'No LinkedIn: Enviar conexão personalizada para 15 recrutadores de automação e IA' }
+        ]
+      },
+
+      // FASE 4: PYTHON, FASTAPI & IA EM CÓDIGO (RUMO AO PLENO)
+      {
+        id: 'f4_1',
+        phase: 'Fase 4: Python & IA em Código',
+        step: 19,
+        title: 'Fundamentos Sólidos de Python & Leitura Crítica de Código',
+        platform: 'Python 3.11+',
+        duration: 'Semanas 1-2',
+        tag: 'Core',
+        side: 'left',
+        subtasks: [
+          { title: 'Setup profissional: Instalar Python 3.11+, uv/venv e configurar VS Code / Antigravity' },
+          { title: 'Dominar variáveis, tipos, Listas e Dicionários (traduzindo JSON do n8n para Python)' },
+          { title: 'Controlar fluxo: if/else, loops (for), funções tipadas (def) e try/except' },
+          { title: 'Desafio de Leitura: Ler um script Python de 80 linhas gerado por IA e explicar linha a linha' }
+        ]
+      },
+      {
+        id: 'f4_2',
+        phase: 'Fase 4: Python & IA em Código',
+        step: 20,
+        title: 'Python + APIs + Dados Reais (httpx, Pandas & Pydantic)',
+        platform: 'Dados & APIs',
+        duration: 'Semanas 3-4',
+        tag: 'Técnico',
+        side: 'right',
+        subtasks: [
+          { title: 'Consumir APIs REST externas usando httpx com headers, tokens e tratamento de status' },
+          { title: 'Manipular CSV/Excel de materiais com Pandas (filtros, duplicidades e limpeza)' },
+          { title: 'Criar modelos Pydantic (BaseModel) para validar schemas e evitar dados sujos' },
+          { title: 'Conectar Python ao Supabase/PostgreSQL e gravar dados saneados via SQL' }
+        ]
+      },
+      {
+        id: 'f4_3',
+        phase: 'Fase 4: Python & IA em Código',
+        step: 21,
+        title: 'Back-End Moderno com FastAPI (Seu Próprio Motor de APIs)',
+        platform: 'FastAPI',
+        duration: 'Semanas 5-6',
+        tag: 'Prática',
+        side: 'left',
+        subtasks: [
+          { title: 'Criar aplicação FastAPI com rotas GET/POST e documentação automática Swagger (/docs)' },
+          { title: 'Integrar Pydantic nos endpoints para validar entrada e saída JSON estrita' },
+          { title: 'Implementar autenticação por API Key (Header) e variáveis seguras em arquivo .env' },
+          { title: 'Conectar um fluxo do n8n chamando sua própria API FastAPI via HTTP Request' }
+        ]
+      },
+      {
+        id: 'f4_4',
+        phase: 'Fase 4: Python & IA em Código',
+        step: 22,
+        title: 'Agentes de IA em Código Puro (SDK + Structured Outputs + Tools)',
+        platform: 'AI Engineering',
+        duration: 'Semanas 7-8',
+        tag: 'Agentes',
+        side: 'right',
+        subtasks: [
+          { title: 'Usar SDK oficial (google-genai / openai) direto no Python sem depender de no-code' },
+          { title: 'Forçar Structured Outputs (JSON Schema via Pydantic) nas respostas do LLM' },
+          { title: 'Implementar Function / Tool Calling dando acesso ao seu banco SQL para a IA' },
+          { title: 'Orquestrar agente multi-etapas com LangGraph ou PydanticAI' }
+        ]
+      },
+      {
+        id: 'f4_5',
+        phase: 'Fase 4: Python & IA em Código',
+        step: 23,
+        title: 'Engenharia Nível Pleno: Testes (pytest), Logs & Docker',
+        platform: 'Engenharia',
+        duration: 'Semanas 9-10',
+        tag: 'Técnico',
+        side: 'left',
+        subtasks: [
+          { title: 'Escrever testes automatizados com pytest cobrindo casos de sucesso e dados inválidos' },
+          { title: 'Substituir print() por logging estruturado e adicionar retries/timeouts nas chamadas' },
+          { title: 'Criar Dockerfile enxuto e rodar sua API FastAPI + Agente dentro de um container' },
+          { title: 'Organizar projeto com Git Flow limpo (branches, commits semânticos e README técnico)' }
+        ]
+      },
+      {
+        id: 'f4_6',
+        phase: 'Fase 4: Python & IA em Código',
+        step: 24,
+        title: 'PROVA DE TRABALHO 4: Microserviço FastAPI + Agente no GitHub',
+        platform: 'GitHub Portfólio',
+        duration: 'Entregável Pleno',
+        tag: 'Entregável',
+        side: 'right',
+        subtasks: [
+          { title: 'Construir API FastAPI recebendo chamados/itens e acionando Agente Python + SQL' },
+          { title: 'Garantir cobertura mínima de testes com pytest rodando sem erros' },
+          { title: 'Publicar repositório completo no GitHub com diagrama de arquitetura e Docker' },
+          { title: 'Atualizar currículo e LinkedIn destacando Python, FastAPI, Pydantic, SQL e AI Engineering' }
         ]
       }
     ];
@@ -2411,6 +2529,13 @@
         const subs = completedSubtasks[id] || [];
         sqlPoints += subs.filter(Boolean).length * 8;
         if (completedItems.has(id)) sqlPoints += 25;
+      });
+
+      // Fase 4 pontua IA em Código & Engenharia Python
+      ['f4_1', 'f4_2', 'f4_3', 'f4_4', 'f4_5', 'f4_6'].forEach(id => {
+        const subs = completedSubtasks[id] || [];
+        aiPoints += subs.filter(Boolean).length * 8;
+        if (completedItems.has(id)) aiPoints += 25;
       });
 
       // Quests e LinkedIn pontuam networking
